@@ -1,0 +1,36 @@
+
+# LearnSpace - Landing Page
+
+## Project Description
+LearnSpace is a responsive online learning platform
+landing page developed as part of the OASIS INFOBYTE
+Web Development and Designing Internship.
+
+## Technologies Used
+- HTML5
+- CSS3
+- Flexbox
+- CSS Media Queries
+
+## Features
+- Responsive navigation bar
+- Hero section with call-to-action
+- Three feature cards
+- About section
+- Footer with contact and social links
+- Responsive desktop and mobile layouts
+
+## Project Structure
+- index.html
+- style.css
+- README.md
+
+## How to Run
+1. Download or clone the project.
+2. Open the project folder in VS Code.
+3. Open index.html in a browser.
+
+## Internship
+OASIS INFOBYTE
+Web Development and Designing
+Level 1 - Landing Page
