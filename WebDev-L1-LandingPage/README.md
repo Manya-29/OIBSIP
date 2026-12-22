@@ -21,9 +21,23 @@ Web Development and Designing Internship.
 - Responsive desktop and mobile layouts
 
 ## Project Structure
-- index.html
-- style.css
-- README.md
+
+WebDev-L1-LandingPage/
+│
+├── index.html
+├── style.css
+├── README.md
+└── screenshots/
+    ├── desktop/
+    │   ├── home.png
+    │   ├── about.png
+    │   ├── features.png
+    │   └── contact.png
+    └── mobile/
+        ├── home.png
+        ├── about.png
+        ├── features.png
+        └── contact.png
 
 ## How to Run
 1. Download or clone the project.
