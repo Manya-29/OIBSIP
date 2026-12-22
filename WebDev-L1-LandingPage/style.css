@@ -1,0 +1,533 @@
+
+/* Remove default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navigation bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 8%;
+    background-color: #ffffff;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #4f46e5;
+}
+
+/* Navigation links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+/* Individual links */
+.nav-links a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 16px;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+    color: #4f46e5;
+}
+
+/* Get Started button */
+.nav-button {
+    text-decoration: none;
+    background-color: #4f46e5;
+    color: white;
+
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Button hover effect */
+.nav-button:hover {
+    background-color: #3730a3;
+}
+
+
+/* Hero Section */
+.hero {
+    min-height: 80vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 80px 8%;
+
+    background-color: #f5f5ff;
+}
+
+/* Hero Content */
+.hero-content {
+    max-width: 750px;
+}
+
+/* Small Welcome Label */
+.hero-label {
+    display: inline-block;
+
+    color: #4f46e5;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+/* Main Heading */
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    color: #1e1b4b;
+
+    margin-bottom: 20px;
+}
+
+/* Highlighted Heading */
+.hero h1 span {
+    color: #4f46e5;
+    display: block;
+}
+
+/* Description */
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #555555;
+
+    margin-bottom: 30px;
+}
+
+/* Hero Button */
+.hero-button {
+    display: inline-block;
+
+    background-color: #4f46e5;
+    color: white;
+
+    text-decoration: none;
+    padding: 15px 30px;
+
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.hero-button:hover {
+    background-color: #3730a3;
+}
+
+
+/* Features Section */
+.features {
+    padding: 80px 8%;
+    background-color: #ffffff;
+}
+
+/* Section Heading */
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.section-heading span {
+    color: #4f46e5;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: #1e1b4b;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    font-size: 16px;
+    color: #666666;
+    line-height: 1.7;
+}
+
+/* Feature Cards Container */
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Individual Feature Card */
+.feature-card {
+    flex: 1;
+    min-width: 220px;
+    max-width: 350px;
+
+    padding: 35px 25px;
+    text-align: center;
+
+    background-color: #f8f8ff;
+    border: 1px solid #e5e5f5;
+    border-radius: 12px;
+}
+
+/* Feature Icon */
+.feature-icon {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+/* Feature Title */
+.feature-card h3 {
+    font-size: 21px;
+    color: #1e1b4b;
+    margin-bottom: 15px;
+}
+
+/* Feature Description */
+.feature-card p {
+    font-size: 15px;
+    color: #666666;
+    line-height: 1.7;
+}
+
+
+/* About Section */
+.about {
+    padding: 90px 8%;
+    background-color: #f5f5ff;
+}
+
+/* About Layout */
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* About Text */
+.about-text {
+    flex: 1;
+}
+
+.about-label {
+    color: #4f46e5;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.about-text h2 {
+    font-size: 36px;
+    color: #1e1b4b;
+    margin: 18px 0;
+}
+
+.about-text > p {
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* About Highlights */
+.about-points {
+    margin-bottom: 25px;
+}
+
+.about-points p {
+    color: #333333;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+/* About Button */
+.about-button {
+    display: inline-block;
+    padding: 13px 25px;
+
+    background-color: #4f46e5;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* About Visual Panel */
+.about-visual {
+    flex: 1;
+    min-height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px;
+
+    background-color: #e5e5ff;
+    border-radius: 15px;
+}
+
+.about-emoji {
+    font-size: 90px;
+    margin-bottom: 20px;
+}
+
+.about-visual h3 {
+    color: #1e1b4b;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.about-visual p {
+    color: #666666;
+    font-size: 16px;
+}
+
+
+/* Footer Section */
+.footer {
+    background-color: #1e1b4b;
+    color: #ffffff;
+    padding: 60px 8% 20px;
+}
+
+/* Footer Columns */
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+
+    margin-bottom: 40px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-column h2 {
+    color: #a5a0ff;
+    font-size: 26px;
+    margin-bottom: 18px;
+}
+
+.footer-column h3 {
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.footer-column p {
+    color: #d1d0e5;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* Footer Navigation */
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column li {
+    margin-bottom: 12px;
+}
+
+.footer-column a {
+    color: #d1d0e5;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-column a:hover {
+    color: #a5a0ff;
+}
+
+/* Social Links */
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+/* Copyright Area */
+.footer-bottom {
+    border-top: 1px solid #45416f;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #d1d0e5;
+    font-size: 13px;
+}
+
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+
+/* Tablets and smaller laptops */
+@media (max-width: 992px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .about-content {
+        gap: 30px;
+    }
+
+    .about-text h2 {
+        font-size: 30px;
+    }
+}
+
+
+/* Mobile devices */
+@media (max-width: 768px) {
+
+    /* Navigation */
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Hero */
+    .hero {
+        min-height: 70vh;
+        padding: 60px 6%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    /* Features */
+    .features {
+        padding: 60px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .feature-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-card {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    /* About */
+    .about {
+        padding: 60px 6%;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .about-text h2 {
+        font-size: 28px;
+    }
+
+    .about-visual {
+        width: 100%;
+    }
+
+    /* Footer */
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+}
+
+
+/* Very small mobile devices */
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .about-text h2 {
+        font-size: 25px;
+    }
+
+}
+
+
+/* Global Styles */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    overflow-x: hidden;
+}
