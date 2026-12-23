@@ -45,3 +45,13 @@ WebDev-L1-LandingPage/
 OASIS INFOBYTE
 Web Development and Designing
 Level 1 - Landing Page
+
+# Landing Page Screenshots
+
+This folder contains screenshots of the LearnSpace Landing Page.
+
+## Desktop
+Screenshots showing the landing page in desktop view.
+
+## Mobile
+Screenshots showing the responsive layout in mobile view.
